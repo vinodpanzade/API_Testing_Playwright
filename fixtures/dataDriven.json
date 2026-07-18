@@ -1,0 +1,26 @@
+[
+    {
+        "testCase": "Standard Blog Post",
+        "title": "Welcome to my new blog",
+        "body": "I am so excited to share my thoughts on software testing with all of you today.",
+        "userId": 1
+    },
+    {
+        "testCase": "Technical Tutorial",
+        "title": "Getting started with Playwright API testing",
+        "body": "This tutorial will teach you how to write your first automated test in less than five minutes of configuration.",
+        "userId": 10
+    },
+    {
+        "testCase": "Product Review",
+        "title": "Review of the latest Wireless Headphones",
+        "body": "The sound quality is crystal clear and the battery life lasts for several days on a single charge.",
+        "userId": 5
+    },
+    {
+        "testCase": "Personal Update",
+        "title": "I am moving to a new city!",
+        "body": "After five great years in London, I have decided to move to sunny Barcelona for a new challenge.",
+        "userId": 2
+    }
+]

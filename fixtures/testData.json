@@ -1,0 +1,15 @@
+{
+    "endpoints": {
+        "posts": "/posts",
+        "singlePost": "/posts/1",
+        "nonExistentPost": "/posts/999",
+        "comments": "/comments",
+        "bearer":"https://httpbin.org/bearer",
+        "Bas64":"https://httpbin.org/basic-auth/user/passwd"
+    },
+    "staticPost": {
+        "title": "A Day in the Life of a Tester",
+        "body": "Quality assurance is about more than just finding bugs; it is about providing confidence to stakeholders.",
+        "userId": 1
+    }
+}
